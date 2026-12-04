@@ -1,23 +1,23 @@
 {
   "source": "https://kworb.net/spotify/artist/1z4g3DjTBBZKhvAroFlhOM_songs.html",
-  "updatedAt": "2026-12-03T07:10:34.208Z",
+  "updatedAt": "2026-12-04T07:53:10.718Z",
   "totals": {
     "tracks": 131,
-    "streams": 7630995444,
-    "daily": 26900212
+    "streams": 7635105976,
+    "daily": 26984390
   },
   "songs": [
     {
       "rank": 1,
       "title": "Streams",
-      "streams": 3792044835,
-      "daily": 25951318
+      "streams": 3794047333,
+      "daily": 25961013
     },
     {
       "rank": 2,
       "title": "Daily",
-      "streams": 930064,
-      "daily": 4275
+      "streams": 1001219,
+      "daily": 4908
     },
     {
       "rank": 3,
@@ -28,770 +28,770 @@
     {
       "rank": 4,
       "title": "Psycho",
-      "streams": 581286291,
-      "daily": 136969
+      "streams": 581578689,
+      "daily": 146199
     },
     {
       "rank": 5,
       "title": "Bad Boy",
-      "streams": 380449186,
-      "daily": 107193
+      "streams": 380687633,
+      "daily": 119223
     },
     {
       "rank": 6,
       "title": "러시안 룰렛 Russian Roulette",
-      "streams": 271650795,
-      "daily": 150810
+      "streams": 271962582,
+      "daily": 155893
     },
     {
       "rank": 7,
       "title": "Peek-A-Boo",
-      "streams": 252798442,
-      "daily": 31970
+      "streams": 252871730,
+      "daily": 36644
     },
     {
       "rank": 8,
       "title": "Red Flavor",
-      "streams": 232095641,
-      "daily": 38645
+      "streams": 232177239,
+      "daily": 40799
     },
     {
       "rank": 9,
       "title": "Feel My Rhythm",
-      "streams": 191354581,
-      "daily": 27433
+      "streams": 191414093,
+      "daily": 29756
     },
     {
       "rank": 10,
       "title": "Queendom",
-      "streams": 144362666,
-      "daily": 13217
+      "streams": 144392681,
+      "daily": 15007
     },
     {
       "rank": 11,
       "title": "Cosmic",
-      "streams": 112533482,
-      "daily": 51958
+      "streams": 112645947,
+      "daily": 56232
     },
     {
       "rank": 12,
       "title": "Dumb Dumb",
-      "streams": 106634298,
-      "daily": 26096
+      "streams": 106693090,
+      "daily": 29396
     },
     {
       "rank": 13,
       "title": "Zimzalabim",
-      "streams": 98916811,
-      "daily": 8420
+      "streams": 98935538,
+      "daily": 9363
     },
     {
       "rank": 14,
       "title": "Power Up",
-      "streams": 92843551,
-      "daily": 9212
+      "streams": 92863803,
+      "daily": 10126
     },
     {
       "rank": 15,
       "title": "Future",
-      "streams": 85737948,
-      "daily": 9204
+      "streams": 85760424,
+      "daily": 11238
     },
     {
       "rank": 16,
       "title": "Day 1",
-      "streams": 78162451,
-      "daily": 86972
+      "streams": 78332264,
+      "daily": 84906
     },
     {
       "rank": 17,
       "title": "In My Dreams",
-      "streams": 56444775,
-      "daily": 22618
+      "streams": 56491247,
+      "daily": 23236
     },
     {
       "rank": 18,
       "title": "Chill Kill",
-      "streams": 54465238,
-      "daily": 9620
+      "streams": 54486998,
+      "daily": 10880
     },
     {
       "rank": 19,
       "title": "Umpah Umpah",
-      "streams": 43241758,
-      "daily": 4444
+      "streams": 43251869,
+      "daily": 5055
     },
     {
       "rank": 20,
       "title": "Bad Boy - English Version, Bonus Track",
-      "streams": 42428991,
-      "daily": 3570
+      "streams": 42436936,
+      "daily": 3972
     },
     {
       "rank": 21,
       "title": "Russian Roulette",
-      "streams": 37545189,
-      "daily": 2373
+      "streams": 37550472,
+      "daily": 2641
     },
     {
       "rank": 22,
-      "title": "In & Out",
-      "streams": 34370096,
-      "daily": 3446
+      "title": "Kingdom Come",
+      "streams": 34390118,
+      "daily": 10183
     },
     {
       "rank": 23,
-      "title": "Kingdom Come",
-      "streams": 34369752,
-      "daily": 8764
+      "title": "In & Out",
+      "streams": 34377553,
+      "daily": 3728
     },
     {
       "rank": 24,
       "title": "Sunny Side Up!",
-      "streams": 27346074,
-      "daily": 2311
+      "streams": 27351846,
+      "daily": 2886
     },
     {
       "rank": 25,
       "title": "7월 7일 One Of These Nights",
-      "streams": 27106812,
-      "daily": 4049
+      "streams": 27116499,
+      "daily": 4843
     },
     {
       "rank": 26,
       "title": "* Close To Me - Red Velvet Remix",
-      "streams": 25951318,
-      "daily": 4275
+      "streams": 25961013,
+      "daily": 4908
     },
     {
       "rank": 27,
       "title": "BAMBOLEO",
-      "streams": 24526555,
-      "daily": 4901
+      "streams": 24537936,
+      "daily": 5690
     },
     {
       "rank": 28,
       "title": "Pose",
-      "streams": 24128722,
-      "daily": 2159
+      "streams": 24133644,
+      "daily": 2461
     },
     {
       "rank": 29,
       "title": "I Just",
-      "streams": 21452986,
-      "daily": 2375
+      "streams": 21458413,
+      "daily": 2713
     },
     {
       "rank": 30,
       "title": "Look",
-      "streams": 20743621,
-      "daily": 3034
+      "streams": 20750673,
+      "daily": 3526
     },
     {
       "rank": 31,
       "title": "WILDSIDE",
-      "streams": 18975923,
-      "daily": 2521
+      "streams": 18982165,
+      "daily": 3121
     },
     {
       "rank": 32,
       "title": "You Better Know",
-      "streams": 18164934,
-      "daily": 2155
+      "streams": 18169776,
+      "daily": 2421
     },
     {
       "rank": 33,
       "title": "Underwater",
-      "streams": 16731877,
-      "daily": 5496
+      "streams": 16745388,
+      "daily": 6755
     },
     {
       "rank": 34,
       "title": "Hello, Sunset",
-      "streams": 15986788,
-      "daily": 2214
+      "streams": 15991944,
+      "daily": 2578
     },
     {
       "rank": 35,
       "title": "LP",
-      "streams": 15811638,
-      "daily": 1863
+      "streams": 15815828,
+      "daily": 2095
     },
     {
       "rank": 36,
       "title": "#Cookie Jar",
-      "streams": 15729824,
-      "daily": 1928
+      "streams": 15734311,
+      "daily": 2243
     },
     {
       "rank": 37,
       "title": "Eyes Locked, Hands Locked",
-      "streams": 14844119,
-      "daily": 1961
+      "streams": 14848551,
+      "daily": 2216
     },
     {
       "rank": 38,
       "title": "Beg For Me",
-      "streams": 14705100,
-      "daily": 1713
+      "streams": 14709014,
+      "daily": 1957
     },
     {
       "rank": 39,
       "title": "Blue Lemonade",
-      "streams": 14228156,
-      "daily": 1663
+      "streams": 14231807,
+      "daily": 1825
     },
     {
       "rank": 40,
       "title": "Beautiful Christmas",
-      "streams": 14030853,
-      "daily": 8909
+      "streams": 14052372,
+      "daily": 10759
     },
     {
       "rank": 41,
       "title": "Zoo",
-      "streams": 13989491,
-      "daily": 1001
+      "streams": 13991897,
+      "daily": 1203
     },
     {
       "rank": 42,
       "title": "Surfin' Boy",
-      "streams": 13636944,
-      "daily": 35379
+      "streams": 13708926,
+      "daily": 35991
     },
     {
       "rank": 43,
       "title": "Oh Boy",
-      "streams": 12639304,
-      "daily": 2083
+      "streams": 12644073,
+      "daily": 2384
     },
     {
       "rank": 44,
       "title": "About Love",
-      "streams": 12561374,
-      "daily": 4061
+      "streams": 12568405,
+      "daily": 3515
     },
     {
       "rank": 45,
       "title": "Remember Forever",
-      "streams": 12144170,
-      "daily": 1155
+      "streams": 12146905,
+      "daily": 1367
     },
     {
       "rank": 46,
       "title": "SAPPY",
-      "streams": 12141818,
-      "daily": 957
+      "streams": 12144151,
+      "daily": 1166
     },
     {
       "rank": 47,
       "title": "Perfect 10",
-      "streams": 12040520,
-      "daily": 2186
+      "streams": 12045605,
+      "daily": 2542
     },
     {
       "rank": 48,
       "title": "Ladies Night",
-      "streams": 11398672,
-      "daily": 1168
+      "streams": 11401543,
+      "daily": 1435
     },
     {
       "rank": 49,
       "title": "My Second Date",
-      "streams": 11081285,
-      "daily": 936
+      "streams": 11083401,
+      "daily": 1058
     },
     {
       "rank": 50,
       "title": "Knock Knock (Who's There?)",
-      "streams": 10986735,
-      "daily": 2224
+      "streams": 10991939,
+      "daily": 2602
     },
     {
       "rank": 51,
       "title": "Pushin' N Pullin'",
-      "streams": 10780437,
-      "daily": 1573
+      "streams": 10784123,
+      "daily": 1843
     },
     {
       "rank": 52,
       "title": "Will I Ever See You Again?",
-      "streams": 10516084,
-      "daily": 3189
+      "streams": 10523409,
+      "daily": 3662
     },
     {
       "rank": 53,
       "title": "Milkshake",
-      "streams": 10515843,
-      "daily": 695
+      "streams": 10517567,
+      "daily": 862
     },
     {
       "rank": 54,
       "title": "Knock On Wood",
-      "streams": 10483706,
-      "daily": 1218
+      "streams": 10486532,
+      "daily": 1413
     },
     {
       "rank": 55,
       "title": "Time To Love",
-      "streams": 10407801,
-      "daily": 1826
+      "streams": 10412248,
+      "daily": 2223
     },
     {
       "rank": 56,
       "title": "Love Is The Way",
-      "streams": 10347246,
-      "daily": 859
+      "streams": 10349322,
+      "daily": 1038
     },
     {
       "rank": 57,
       "title": "Rainbow Halo",
-      "streams": 10277821,
-      "daily": 1420
+      "streams": 10280937,
+      "daily": 1558
     },
     {
       "rank": 58,
       "title": "Moonlight Melody",
-      "streams": 9960725,
-      "daily": 1164
+      "streams": 9963325,
+      "daily": 1300
     },
     {
       "rank": 59,
       "title": "Sunflower",
-      "streams": 9828699,
-      "daily": 2541
+      "streams": 9834609,
+      "daily": 2955
     },
     {
       "rank": 60,
       "title": "Last Drop",
-      "streams": 9650548,
-      "daily": 3365
+      "streams": 9658428,
+      "daily": 3940
     },
     {
       "rank": 61,
       "title": "Milky Way",
-      "streams": 9071810,
-      "daily": 889
+      "streams": 9073913,
+      "daily": 1051
     },
     {
       "rank": 62,
       "title": "Carpool",
-      "streams": 9068569,
-      "daily": 867
+      "streams": 9070523,
+      "daily": 977
     },
     {
       "rank": 63,
       "title": "Attaboy",
-      "streams": 9064722,
-      "daily": 892
+      "streams": 9066812,
+      "daily": 1045
     },
     {
       "rank": 64,
       "title": "Lucky Girl",
-      "streams": 8817170,
-      "daily": 1311
+      "streams": 8820259,
+      "daily": 1544
     },
     {
       "rank": 65,
       "title": "Cool Hot Sweet Love",
-      "streams": 8598282,
-      "daily": 833
+      "streams": 8600363,
+      "daily": 1040
     },
     {
       "rank": 66,
       "title": "Good, Bad, Ugly",
-      "streams": 8578125,
-      "daily": 1354
+      "streams": 8580992,
+      "daily": 1433
     },
     {
       "rank": 67,
       "title": "Time Slip",
-      "streams": 8495689,
-      "daily": 1520
+      "streams": 8499444,
+      "daily": 1877
     },
     {
       "rank": 68,
       "title": "Hear The Sea",
-      "streams": 8482739,
-      "daily": 2528
+      "streams": 8488238,
+      "daily": 2749
     },
     {
       "rank": 69,
       "title": "All Right",
-      "streams": 8438730,
-      "daily": 762
+      "streams": 8440469,
+      "daily": 869
     },
     {
       "rank": 70,
       "title": "Parade",
-      "streams": 8177351,
-      "daily": 665
+      "streams": 8178889,
+      "daily": 769
     },
     {
       "rank": 71,
       "title": "Bing Bing",
-      "streams": 8081081,
-      "daily": 571
+      "streams": 8082417,
+      "daily": 668
     },
     {
       "rank": 72,
       "title": "Jumpin'",
-      "streams": 7873660,
-      "daily": 672
+      "streams": 7875181,
+      "daily": 760
     },
     {
       "rank": 73,
       "title": "Iced Coffee",
-      "streams": 7828006,
-      "daily": 2140
+      "streams": 7832773,
+      "daily": 2383
     },
     {
       "rank": 74,
       "title": "La Rouge - Special Track",
-      "streams": 7756643,
-      "daily": 865
+      "streams": 7758666,
+      "daily": 1011
     },
     {
       "rank": 75,
       "title": "Better Be",
-      "streams": 7739791,
-      "daily": 831
+      "streams": 7741583,
+      "daily": 896
     },
     {
       "rank": 76,
       "title": "Red Dress",
-      "streams": 7645206,
-      "daily": 795
+      "streams": 7647026,
+      "daily": 910
     },
     {
       "rank": 77,
       "title": "Nightmare",
-      "streams": 7482271,
-      "daily": 1740
+      "streams": 7486065,
+      "daily": 1897
     },
     {
       "rank": 78,
       "title": "One Kiss",
-      "streams": 7203225,
-      "daily": 1659
+      "streams": 7207137,
+      "daily": 1956
     },
     {
       "rank": 79,
       "title": "Huff n Puff",
-      "streams": 7080025,
-      "daily": 1096
+      "streams": 7082574,
+      "daily": 1274
     },
     {
       "rank": 80,
       "title": "Bad Dracula",
-      "streams": 6896205,
-      "daily": 856
+      "streams": 6897831,
+      "daily": 813
     },
     {
       "rank": 81,
       "title": "Night Drive",
-      "streams": 6883635,
-      "daily": 2608
+      "streams": 6889012,
+      "daily": 2688
     },
     {
       "rank": 82,
       "title": "Love Arcade",
-      "streams": 6737563,
-      "daily": 1988
+      "streams": 6741594,
+      "daily": 2015
     },
     {
       "rank": 83,
       "title": "Sayonara",
-      "streams": 6536149,
-      "daily": 729
+      "streams": 6537794,
+      "daily": 822
     },
     {
       "rank": 84,
       "title": "With You",
-      "streams": 6408083,
-      "daily": 509
+      "streams": 6409251,
+      "daily": 584
     },
     {
       "rank": 85,
       "title": "Bubble",
-      "streams": 6341583,
-      "daily": 1907
+      "streams": 6345565,
+      "daily": 1991
     },
     {
       "rank": 86,
       "title": "Hit That Drum",
-      "streams": 6300489,
-      "daily": 631
+      "streams": 6301876,
+      "daily": 693
     },
     {
       "rank": 87,
       "title": "Light Me Up",
-      "streams": 6215372,
-      "daily": 683
+      "streams": 6216848,
+      "daily": 738
     },
     {
       "rank": 88,
       "title": "Aitai-tai",
-      "streams": 6200725,
-      "daily": 1691
+      "streams": 6203836,
+      "daily": 1555
     },
     {
       "rank": 89,
       "title": "Sweet Dreams",
-      "streams": 6111668,
-      "daily": 1707
+      "streams": 6115603,
+      "daily": 1967
     },
     {
       "rank": 90,
       "title": "My Dear",
-      "streams": 5989585,
-      "daily": 1512
+      "streams": 5992868,
+      "daily": 1641
     },
     {
       "rank": 91,
       "title": "Bulldozer",
-      "streams": 5871418,
-      "daily": 1372
+      "streams": 5874643,
+      "daily": 1612
     },
     {
       "rank": 92,
       "title": "Sunny Afternoon",
-      "streams": 5858512,
-      "daily": 807
+      "streams": 5860392,
+      "daily": 940
     },
     {
       "rank": 93,
       "title": "Mojito",
-      "streams": 5782226,
-      "daily": 564
+      "streams": 5783513,
+      "daily": 643
     },
     {
       "rank": 94,
       "title": "Fool",
-      "streams": 5626298,
-      "daily": 563
+      "streams": 5627633,
+      "daily": 667
     },
     {
       "rank": 95,
       "title": "Cool World",
-      "streams": 5594384,
-      "daily": 984
+      "streams": 5596119,
+      "daily": 867
     },
     {
       "rank": 96,
       "title": "Don't U Wait No More",
-      "streams": 5501551,
-      "daily": 663
+      "streams": 5503217,
+      "daily": 833
     },
     {
       "rank": 97,
       "title": "Mosquito",
-      "streams": 5390166,
-      "daily": 444
+      "streams": 5391116,
+      "daily": 475
     },
     {
       "rank": 98,
       "title": "Lady's Room",
-      "streams": 5287294,
-      "daily": 815
+      "streams": 5289119,
+      "daily": 912
     },
     {
       "rank": 99,
       "title": "Mr. E",
-      "streams": 5072911,
-      "daily": 414
+      "streams": 5073830,
+      "daily": 459
     },
     {
       "rank": 100,
       "title": "Campfire",
-      "streams": 4994147,
-      "daily": 624
+      "streams": 4995553,
+      "daily": 703
     },
     {
       "rank": 101,
       "title": "Scenery",
-      "streams": 4890354,
-      "daily": 1230
+      "streams": 4893108,
+      "daily": 1377
     },
     {
       "rank": 102,
       "title": "Wings",
-      "streams": 4788009,
-      "daily": 1076
+      "streams": 4790577,
+      "daily": 1284
     },
     {
       "rank": 103,
       "title": "처음인가요 First Time",
-      "streams": 4552216,
-      "daily": 450
+      "streams": 4553425,
+      "daily": 604
     },
     {
       "rank": 104,
       "title": "Some Love",
-      "streams": 4536326,
-      "daily": 441
+      "streams": 4537288,
+      "daily": 481
     },
     {
       "rank": 105,
       "title": "Marionette",
-      "streams": 4469635,
-      "daily": 660
+      "streams": 4471202,
+      "daily": 783
     },
     {
       "rank": 106,
       "title": "Color of Love",
-      "streams": 4430950,
-      "daily": 761
+      "streams": 4432519,
+      "daily": 784
     },
     {
       "rank": 107,
       "title": "Swimming Pool",
-      "streams": 4353197,
-      "daily": 527
+      "streams": 4354357,
+      "daily": 580
     },
     {
       "rank": 108,
       "title": "Orchestra",
-      "streams": 3757012,
-      "daily": 7711
+      "streams": 3774282,
+      "daily": 8635
     },
     {
       "rank": 109,
       "title": "7월 7일 One Of These Nights - Piano Version",
-      "streams": 3172702,
-      "daily": 214
+      "streams": 3173283,
+      "daily": 290
     },
     {
       "rank": 110,
       "title": "장미꽃 향기는 바람에 날리고 Rose Scent Breeze",
-      "streams": 3074061,
-      "daily": 375
+      "streams": 3075000,
+      "daily": 469
     },
     {
       "rank": 111,
       "title": "'Cause it's you",
-      "streams": 3023291,
-      "daily": 329
+      "streams": 3024023,
+      "daily": 366
     },
     {
       "rank": 112,
       "title": "Snap Snap",
-      "streams": 2189993,
-      "daily": 409
+      "streams": 2190744,
+      "daily": 375
     },
     {
       "rank": 113,
       "title": "Bad Boy - PREP Remix",
-      "streams": 2110600,
-      "daily": 247
+      "streams": 2111139,
+      "daily": 269
     },
     {
       "rank": 114,
       "title": "Hula Hoop",
-      "streams": 2099603,
-      "daily": 3085
+      "streams": 2106710,
+      "daily": 3553
     },
     {
       "rank": 115,
       "title": "Hot Girls Cold Vibe",
-      "streams": 2008808,
-      "daily": 2715
+      "streams": 2014626,
+      "daily": 2909
     },
     {
       "rank": 116,
       "title": "Jackpot",
-      "streams": 1796275,
-      "daily": 302
+      "streams": 1796959,
+      "daily": 342
     },
     {
       "rank": 117,
       "title": "Hawaii",
-      "streams": 1524106,
-      "daily": 2137
+      "streams": 1528789,
+      "daily": 2341
     },
     {
       "rank": 118,
       "title": "Run Devil Run",
-      "streams": 1361964,
-      "daily": 622
+      "streams": 1363260,
+      "daily": 648
     },
     {
       "rank": 119,
       "title": "Power Up - Japanese Version",
-      "streams": 1357773,
-      "daily": 125
+      "streams": 1358056,
+      "daily": 141
     },
     {
       "rank": 120,
       "title": "Peek-A-Boo - Japanese Version",
-      "streams": 1305417,
-      "daily": 134
+      "streams": 1305719,
+      "daily": 151
     },
     {
       "rank": 121,
       "title": "Future - Instrumental",
-      "streams": 1261067,
-      "daily": 79
+      "streams": 1261320,
+      "daily": 126
     },
     {
       "rank": 122,
       "title": "Queendom - Demicat Remix",
-      "streams": 1205395,
-      "daily": 116
+      "streams": 1205723,
+      "daily": 164
     },
     {
       "rank": 123,
       "title": "7월 7일 One Of These Nights - De-Capo Version",
-      "streams": 1203741,
-      "daily": 94
+      "streams": 1203975,
+      "daily": 117
     },
     {
       "rank": 124,
       "title": "7월 7일 One Of These Nights - Joe Millionaire Version",
-      "streams": 1187050,
-      "daily": 120
+      "streams": 1187321,
+      "daily": 135
     },
     {
       "rank": 125,
       "title": "Bad Boy - Slom Remix",
-      "streams": 1109698,
-      "daily": 298
+      "streams": 1110350,
+      "daily": 326
     },
     {
       "rank": 126,
       "title": "Bad Boy - nomad Remix",
-      "streams": 887511,
-      "daily": 84
+      "streams": 887740,
+      "daily": 114
     },
     {
       "rank": 127,
       "title": "Rookie - Japanese Version",
-      "streams": 810312,
-      "daily": 118
+      "streams": 810558,
+      "daily": 123
     },
     {
       "rank": 128,
       "title": "Red Flavor - Mar Vista Remix",
-      "streams": 373801,
-      "daily": 91
+      "streams": 374025,
+      "daily": 112
     },
     {
       "rank": 129,
       "title": "Milky Way - Instrumental",
-      "streams": 243620,
-      "daily": 12
+      "streams": 243649,
+      "daily": 14
     },
     {
       "rank": 130,
       "title": "Surfin' Boy - Flamingosis Remix",
-      "streams": 174733,
-      "daily": 298
+      "streams": 175391,
+      "daily": 329
     },
     {
       "rank": 131,
       "title": "Surfin' Boy - RAKUNELAMA Remix",
-      "streams": 131682,
-      "daily": 236
+      "streams": 132219,
+      "daily": 268
     }
   ]
 }
